@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Registro de Cursos y Notas</title>
+</head>
+<body>
+  <h1>Registro de Cursos y Notas (Máximo 15)</h1>
+
+  <div id="formulario">
+    <label for="nombreCurso">Nombre del curso:</label>
+    <input type="text" id="nombreCurso"><br><br>
+
+    <label for="notaCurso">Nota del curso (0 a 100):</label>
+    <input type="number" id="notaCurso" min="0" max="100"><br><br>
+
+    <button id="btnRegistrar">Registrar Nota</button>
+  </div>
+
+  <div id="listaCursos" style="margin-top: 20px;"></div>
+  <div id="resultado" style="margin-top: 20px;"></div>
+
+  <script src="Cursos.js"></script>
+</body>
+</html>
